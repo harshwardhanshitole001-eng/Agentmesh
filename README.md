@@ -1,5 +1,11 @@
 # AgentMesh
 
+Discovery playground and cross-site orchestrator for the open agentic web. Paste any site URL: AgentMesh finds its ⁠ .network.json ⁠, scores it, draws its tools on a live graph and lets a model chain tools across sites.
+
+*Live Demo:* [https://agentmesh-wou7.onrender.com]
+
+Full stack, *zero npm dependencies* (Node 18+).
+
 Discovery playground and cross-site orchestrator for the open agentic web.
 Paste any site URL: AgentMesh finds its `.network.json`, scores it, draws its tools on a live graph and lets a model chain tools across sites.
 
